@@ -1,74 +1,62 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,7B2FFF,00F5FF,FF00E5,7B2FFF&height=240&section=header&text=SIDDHANTA%20DUTTA%20MUDI&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=SCARY%20SHERLOCK%20%2F%20CSE%20%2F%20AI%20%2F%20QUANTUM&descAlignY=60&descSize=18" width="100%" alt="Siddhanta Dutta Mudi banner"/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&multiline=true&width=850&height=100&lines=Deduction+over+distraction.;Quantum+x+Machine+Learning;Full-Stack+%7C+DSA+%7C+AI%2FML;Top+10+%7C+Oracle+APEX+Xcelerate+26" alt="typing"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,7B2FFF,00F5FF,FF00E5,7B2FFF&height=240&section=header&text=SIDDHANTA%20DUTTA%20MUDI&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=SCARY%20SHERLOCK%20%2F%2F%20AI%20%C2%B7%20QUANTUM%20%C2%B7%20SYSTEMS&descAlignY=60&descSize=17" width="100%" alt="Siddhanta Dutta Mudi banner"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=850&height=55&lines=%3E_+Deduction+over+distraction.;%3E_+Quantum+Computing+x+Machine+Learning;%3E_+Python+3.13.5+%7C+DSA+%7C+AI%2FML+%7C+Full-Stack;%3E_+Top+10+%7C+Oracle+APEX+Xcelerate+%2726" alt="typing"/>
   <br/>
   <img src="assets/neon-divider.svg" width="100%" alt="neon divider"/>
 </div>
 
 <br/>
 
-## 🕵️ CASE FILE // PLAYER CARD
-
-```yaml
-HANDLE         : "scary-sherlock"
-NAME           : "Siddhanta Dutta Mudi"
-CLASS          : "Systems & Software Engineer (CSE '26)"
-ORIGIN         : "Dubrajpur, Birbhum, West Bengal"
-NATIVE_LANG    : "Bengali"
-LEVEL          : "B.Tech CSE, GCETTS (MAKAUT) — CGPA 8.13"
-STATUS         : "Open to Software, Data, and AI/ML roles"
-CURRENT_QUEST  : "Joining TCS Prime as System Engineer"
-```
+<div align="center">
+  <img src="assets/hud-card.svg" width="100%" alt="Scary Sherlock Cyberpunk Player HUD"/>
+</div>
 
 <br/>
 
-## 🏆 ACHIEVEMENTS
-
 <div align="center">
 
-![TCS Prime](https://img.shields.io/badge/TCS_Prime-System_Engineer_Offer_%28NQT_2026%29-00F5FF?style=for-the-badge&logoColor=0A0A12)
-![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-Top_10_Xcelerate_26-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Academics](https://img.shields.io/badge/Academics-90%25_Madhyamik_%7C_94%25_HS-7B2FFF?style=for-the-badge&logoColor=white)
+[![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-Top_10_Xcelerate_%2726-0A0A12?style=for-the-badge&logo=oracle&logoColor=F80000&labelColor=121222)](https://github.com/scary-sherlock)
+![B.Tech CSE](https://img.shields.io/badge/B.Tech-CSE-0A0A12?style=for-the-badge&logoColor=00F5FF&labelColor=7B2FFF)
+![COD Mobile](https://img.shields.io/badge/COD_Mobile-Ranked_%2F_DMZ_Recon-0A0A12?style=for-the-badge&logoColor=39FF14&labelColor=121222)
 
 </div>
-
-- **TCS Prime System Engineer offer** (NQT 2026)
-- **Top 10**, Oracle APEX Xcelerate '26 Hackathon
-- **90%** Madhyamik / **94%** Higher Secondary
 
 <br/>
 <img src="assets/neon-divider.svg" width="100%" alt="neon divider"/>
 <br/>
 
-## 🧪 FEATURED PROJECTS
+## 🗂️ CASE FILES // FEATURED PROJECTS
 
 <table>
   <tr>
     <td width="33%" valign="top">
+      <code>CASE #01</code>
       <h3>🧬 Quantum-Enhanced-Drug-Discovery</h3>
-      <p>36-file final-year project combining quantum chemistry simulations with machine learning.<br/>Built with PySCF, VQE scripts, and a PyTorch Graph Neural Network.</p>
+      <p>36-file final-year project bridging quantum chemistry and deep learning.<br/>PySCF, VQE scripts, and a PyTorch Graph Neural Network.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3.13.5-00F5FF?style=flat-square&logo=python&logoColor=0A0A12" alt="Python"/>
-        <img src="https://img.shields.io/badge/PyTorch-GNN-FF00E5?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-        <img src="https://img.shields.io/badge/PySCF-VQE-7B2FFF?style=flat-square" alt="PySCF"/>
+        <img src="https://img.shields.io/badge/Python-3.13.5-0A0A12?style=flat-square&logo=python&logoColor=00F5FF&labelColor=121222" alt="Python"/>
+        <img src="https://img.shields.io/badge/PyTorch-GNN-0A0A12?style=flat-square&logo=pytorch&logoColor=FF00E5&labelColor=121222" alt="PyTorch"/>
+        <img src="https://img.shields.io/badge/PySCF-VQE-0A0A12?style=flat-square&labelColor=7B2FFF" alt="PySCF"/>
       </p>
-      <p><a href="https://github.com/scary-sherlock/Quantum-Enhanced-Drug-Discovery"><strong>▸ View Repo</strong></a></p>
+      <p><a href="https://github.com/scary-sherlock/Quantum-Enhanced-Drug-Discovery"><strong>▸ OPEN CASE FILE</strong></a></p>
     </td>
     <td width="33%" valign="top">
+      <code>CASE #02</code>
       <h3>📏 evalmetrics (v0.1.0)</h3>
-      <p>Typed Python evaluation library designed for strict static analysis and clean distribution.<br/>93% test coverage with sdist + wheel packaging.</p>
+      <p>Typed Python evaluation library engineered for strict static verification.<br/>93% test coverage with sdist + wheel packaging.</p>
       <p>
-        <img src="https://img.shields.io/badge/Python-3.13.5-00F5FF?style=flat-square&logo=python&logoColor=0A0A12" alt="Python"/>
-        <img src="https://img.shields.io/badge/Coverage-93%25-39FF14?style=flat-square&logo=pytest&logoColor=0A0A12" alt="Coverage 93%"/>
-        <img src="https://img.shields.io/badge/Packaging-hatchling-7B2FFF?style=flat-square" alt="hatchling"/>
+        <img src="https://img.shields.io/badge/Python-3.13.5-0A0A12?style=flat-square&logo=python&logoColor=00F5FF&labelColor=121222" alt="Python"/>
+        <img src="https://img.shields.io/badge/Coverage-93%25-0A0A12?style=flat-square&logo=pytest&logoColor=39FF14&labelColor=121222" alt="Coverage 93%"/>
+        <img src="https://img.shields.io/badge/Build-hatchling-0A0A12?style=flat-square&labelColor=7B2FFF" alt="hatchling"/>
       </p>
     </td>
     <td width="33%" valign="top">
+      <code>CASE #03</code>
       <h3>🎓 EduReach</h3>
-      <p>Full-stack educational platform built for accessibility and student collaboration.<br/>Developed across undergraduate and hackathon work.</p>
+      <p>Full-stack educational platform designed for seamless student workflows.<br/>Built across undergraduate and hackathon engineering.</p>
       <p>
-        <img src="https://img.shields.io/badge/Full--Stack-Web-00F5FF?style=flat-square" alt="Full-Stack"/>
-        <img src="https://img.shields.io/badge/SQL-DBMS-FF00E5?style=flat-square" alt="SQL DBMS"/>
+        <img src="https://img.shields.io/badge/Full--Stack-Platform-0A0A12?style=flat-square&labelColor=00F5FF" alt="Full-Stack"/>
+        <img src="https://img.shields.io/badge/SQL-DBMS-0A0A12?style=flat-square&labelColor=FF00E5" alt="SQL DBMS"/>
       </p>
     </td>
   </tr>
@@ -78,57 +66,62 @@ CURRENT_QUEST  : "Joining TCS Prime as System Engineer"
 <img src="assets/neon-divider.svg" width="100%" alt="neon divider"/>
 <br/>
 
-## ⚡ TECH ARSENAL
+## ⚡ CYBER ARSENAL
 
 <div align="center">
 
-### `// LANGUAGES & CORE CS`
+`// LANGUAGES & COMPUTER SCIENCE`
+
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Languages"/>
 
 <br/><br/>
 
-![Python 3.13.5](https://img.shields.io/badge/Python-3.13.5-00F5FF?style=for-the-badge&logo=python&logoColor=0A0A12)
-![SQL DBMS](https://img.shields.io/badge/SQL_%2F_DBMS-7B2FFF?style=for-the-badge&logo=postgresql&logoColor=white)
-![DSA](https://img.shields.io/badge/DSA_%2F_Competitive_Programming-FF00E5?style=for-the-badge)
-![OS](https://img.shields.io/badge/Operating_Systems-0A0A12?style=for-the-badge&logoColor=00F5FF)
-![CN](https://img.shields.io/badge/Computer_Networks-0A0A12?style=for-the-badge&logoColor=00F5FF)
-![Full Stack](https://img.shields.io/badge/Full--Stack_Development-7B2FFF?style=for-the-badge)
-
-### `// AI, QUANTUM & ENGINEERING`
-
-<img src="https://skillicons.dev/icons?i=pytorch,git" alt="AI and Git"/>
+![Python 3.13.5](https://img.shields.io/badge/Python-3.13.5-0A0A12?style=for-the-badge&logo=python&logoColor=00F5FF&labelColor=121222)
+![SQL DBMS](https://img.shields.io/badge/SQL_%2F_DBMS-0A0A12?style=for-the-badge&logo=postgresql&logoColor=00F5FF&labelColor=121222)
+![DSA](https://img.shields.io/badge/DSA_%2F_Competitive_Programming-0A0A12?style=for-the-badge&labelColor=7B2FFF)
+![OS](https://img.shields.io/badge/Operating_Systems-0A0A12?style=for-the-badge&labelColor=121222)
+![CN](https://img.shields.io/badge/Computer_Networks-0A0A12?style=for-the-badge&labelColor=121222)
+![Full Stack](https://img.shields.io/badge/Full--Stack_Development-0A0A12?style=for-the-badge&labelColor=FF00E5)
 
 <br/><br/>
 
-![AI ML](https://img.shields.io/badge/AI_%2F_ML-FF00E5?style=for-the-badge)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![mypy](https://img.shields.io/badge/mypy-strict-7B2FFF?style=for-the-badge)
-![ruff](https://img.shields.io/badge/ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=0A0A12)
-![pyright](https://img.shields.io/badge/pyright-strict-00F5FF?style=for-the-badge)
-![PySCF](https://img.shields.io/badge/PySCF-Quantum-7B2FFF?style=for-the-badge)
-![hatchling](https://img.shields.io/badge/hatchling-build-FF00E5?style=for-the-badge)
-![twine](https://img.shields.io/badge/twine-publish-00F5FF?style=for-the-badge)
-![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-Top_10_Xcelerate_26-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+`// AI, QUANTUM & PYTHON TOOLING`
 
-### `// DEV ENVIRONMENT`
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=pytorch,git" alt="PyTorch and Git"/>
+
+<br/><br/>
+
+![AI ML](https://img.shields.io/badge/AI_%2F_ML-0A0A12?style=for-the-badge&labelColor=FF00E5)
+![PySCF](https://img.shields.io/badge/PySCF-Quantum-0A0A12?style=for-the-badge&labelColor=7B2FFF)
+![pytest](https://img.shields.io/badge/pytest-0A0A12?style=for-the-badge&logo=pytest&logoColor=00F5FF&labelColor=121222)
+![mypy](https://img.shields.io/badge/mypy-strict-0A0A12?style=for-the-badge&labelColor=7B2FFF)
+![ruff](https://img.shields.io/badge/ruff-0A0A12?style=for-the-badge&logo=ruff&logoColor=39FF14&labelColor=121222)
+![pyright](https://img.shields.io/badge/pyright-strict-0A0A12?style=for-the-badge&labelColor=00F5FF)
+![hatchling](https://img.shields.io/badge/hatchling-0A0A12?style=for-the-badge&labelColor=121222)
+![twine](https://img.shields.io/badge/twine-0A0A12?style=for-the-badge&labelColor=121222)
+
+<br/><br/>
+
+`// WORKSTATION & DAILY STACK`
+
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,powershell,windows,cloudflare,npm,gcp,anaconda" alt="Dev Environment"/>
 
 <br/><br/>
 
-![Windows 11](https://img.shields.io/badge/Windows_11-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
-![Google Gemini API](https://img.shields.io/badge/Google_Gemini_API-7B2FFF?style=for-the-badge&logo=googlegemini&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Antigravity IDE](https://img.shields.io/badge/Google_Antigravity-IDE_%2F_CLI-00F5FF?style=for-the-badge)
-
-### `// DAILY SOFTWARE & GAMING`
-
 <img src="https://skillicons.dev/icons?i=firefox,telegram,discord" alt="Daily Software"/>
 
 <br/><br/>
 
-![COD Mobile](https://img.shields.io/badge/Call_of_Duty%3A_Mobile-Ranked_%2F_DMZ_Recon-39FF14?style=for-the-badge)
+![Windows 11](https://img.shields.io/badge/Windows_11-0A0A12?style=for-the-badge&logo=windows11&logoColor=00F5FF&labelColor=121222)
+![Google Gemini API](https://img.shields.io/badge/Google_Gemini_API-0A0A12?style=for-the-badge&logo=googlegemini&logoColor=7B2FFF&labelColor=121222)
+![n8n](https://img.shields.io/badge/n8n-0A0A12?style=for-the-badge&logo=n8n&logoColor=FF00E5&labelColor=121222)
+![Antigravity IDE](https://img.shields.io/badge/Google_Antigravity-IDE_%2F_CLI-0A0A12?style=for-the-badge&labelColor=00F5FF)
 
 </div>
 
@@ -136,24 +129,11 @@ CURRENT_QUEST  : "Joining TCS Prime as System Engineer"
 <img src="assets/neon-divider.svg" width="100%" alt="neon divider"/>
 <br/>
 
-## 📊 STATS & ANALYTICS
+## 📡 TELEMETRY & ACTIVITY
 
 <div align="center">
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=scary-sherlock&show_icons=true&hide_border=true&bg_color=0A0A12&title_color=00F5FF&icon_color=FF00E5&text_color=E6E6FA&ring_color=7B2FFF&border_radius=12" width="100%" alt="GitHub Stats"/>
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=scary-sherlock&layout=compact&hide_border=true&bg_color=0A0A12&title_color=00F5FF&text_color=E6E6FA&langs_count=8" width="100%" alt="Top Languages"/>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=scary-sherlock&background=0A0A12&border=7B2FFF&ring=00F5FF&fire=FF00E5&currStreakLabel=00F5FF&sideNums=E6E6FA&sideLabels=FF00E5&dates=A0A0C0&hide_border=true" width="75%" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=scary-sherlock&background=0A0A12&border=7B2FFF&ring=00F5FF&fire=FF00E5&currStreakLabel=00F5FF&sideNums=E6E6FA&sideLabels=FF00E5&dates=A0A0C0&hide_border=true" width="72%" alt="GitHub Streak"/>
 
 <br/><br/>
 
@@ -168,40 +148,32 @@ CURRENT_QUEST  : "Joining TCS Prime as System Engineer"
 <img src="assets/neon-divider.svg" width="100%" alt="neon divider"/>
 <br/>
 
-## 🎯 COMPETITIVE PROGRAMMING
+## 🎯 ARENA & SIGNALS
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=0A0A12)](https://leetcode.com/u/siddhantaduttamudi2004)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Scary_Sherlock)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/siddhantadut3vzb)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/scary_sherlock)
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=0A0A12)](https://www.hackerrank.com/profile/callofdutysdm201)
-
-</div>
+[![LeetCode](https://img.shields.io/badge/LeetCode-0A0A12?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=121222)](https://leetcode.com/u/siddhantaduttamudi2004)
+[![Codeforces](https://img.shields.io/badge/Codeforces-0A0A12?style=for-the-badge&logo=codeforces&logoColor=00F5FF&labelColor=121222)](https://codeforces.com/profile/Scary_Sherlock)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-0A0A12?style=for-the-badge&logo=geeksforgeeks&logoColor=39FF14&labelColor=121222)](https://www.geeksforgeeks.org/user/siddhantadut3vzb)
+[![CodeChef](https://img.shields.io/badge/CodeChef-0A0A12?style=for-the-badge&logo=codechef&logoColor=E6E6FA&labelColor=121222)](https://www.codechef.com/users/scary_sherlock)
+[![HackerRank](https://img.shields.io/badge/HackerRank-0A0A12?style=for-the-badge&logo=hackerrank&logoColor=39FF14&labelColor=121222)](https://www.hackerrank.com/profile/callofdutysdm201)
 
 <br/>
 
-## 📡 CONNECT
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-0A0A12?style=for-the-badge&logo=github&logoColor=00F5FF)](https://github.com/scary-sherlock)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/siddhanta-dutta-mudi)
-[![X](https://img.shields.io/badge/X-0A0A12?style=for-the-badge&logo=x&logoColor=FF00E5)](https://x.com/scary_sherlock4)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/scarysherlock_4)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1107957355750109224)
+[![GitHub](https://img.shields.io/badge/GitHub-0A0A12?style=for-the-badge&logo=github&logoColor=00F5FF&labelColor=121222)](https://github.com/scary-sherlock)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A12?style=for-the-badge&logo=linkedin&logoColor=00F5FF&labelColor=121222)](https://www.linkedin.com/in/siddhanta-dutta-mudi)
+[![X](https://img.shields.io/badge/X-0A0A12?style=for-the-badge&logo=x&logoColor=FF00E5&labelColor=121222)](https://x.com/scary_sherlock4)
+[![Instagram](https://img.shields.io/badge/Instagram-0A0A12?style=for-the-badge&logo=instagram&logoColor=FF00E5&labelColor=121222)](https://www.instagram.com/scarysherlock_4)
+[![Discord](https://img.shields.io/badge/Discord-0A0A12?style=for-the-badge&logo=discord&logoColor=7B2FFF&labelColor=121222)](https://discord.com/users/1107957355750109224)
 
 </div>
 
-<br/>
-<img src="assets/neon-divider.svg" width="100%" alt="neon divider"/>
 <br/>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=scary-sherlock&color=ff00e5&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views"/>
   <br/><br/>
-  <code>Every clue leads somewhere. // END OF FILE</code>
+  <code>Every clue leads somewhere. // END OF TRANSMISSION</code>
   <br/><br/>
-  <img src="assets/neon-divider.svg" width="100%" alt="neon divider"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,7B2FFF,00F5FF,FF00E5,7B2FFF&height=120&section=footer&animation=twinkling" width="100%" alt="footer neon wave"/>
 </div>
