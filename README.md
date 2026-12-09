@@ -15,9 +15,9 @@
 
 <div align="center">
 
-[![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-Top_10_Xcelerate_%2726-0A0A12?style=for-the-badge&logo=oracle&logoColor=F80000&labelColor=121222)](https://github.com/scary-sherlock)
-![B.Tech CSE](https://img.shields.io/badge/B.Tech-CSE-0A0A12?style=for-the-badge&logoColor=00F5FF&labelColor=7B2FFF)
-![COD Mobile](https://img.shields.io/badge/COD_Mobile-Ranked_%2F_DMZ_Recon-0A0A12?style=for-the-badge&logoColor=39FF14&labelColor=121222)
+[![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-Top_10_Xcelerate_%2726-0A0A12?style=for-the-badge&labelColor=121222&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0Y4MDAwMCI%2BPHBhdGggZD0iTTcgN2gxMGE1IDUgMCAwIDEgMCAxMEg3QTUgNSAwIDAgMSA3IDdtMCAyLjVhMi41IDIuNSAwIDAgMCAwIDVoMTBhMi41IDIuNSAwIDAgMCAwLTVIN3oiLz48L3N2Zz4%3D)](https://github.com/scary-sherlock)
+![B.Tech CSE](https://img.shields.io/badge/B.Tech-CSE-0A0A12?style=for-the-badge&labelColor=7B2FFF)
+![COD Mobile](https://img.shields.io/badge/COD_Mobile-Ranked_%2F_DMZ_Recon-0A0A12?style=for-the-badge&labelColor=39FF14)
 
 </div>
 
@@ -118,7 +118,7 @@
 
 <br/><br/>
 
-![Windows 11](https://img.shields.io/badge/Windows_11-0A0A12?style=for-the-badge&logo=windows11&logoColor=00F5FF&labelColor=121222)
+![Windows 11](https://img.shields.io/badge/Windows_11-0A0A12?style=for-the-badge&labelColor=121222&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRjVGRiI%2BPHBhdGggZD0iTTMgM2g4LjV2OC41SDNWM205LjUgMEgyMXY4LjVoLTguNVYzTTMgMTIuNWg4LjVWMjFIM3YtOC41bTkuNSAwSDIxVjIxaC04LjV2LTguNXoiLz48L3N2Zz4%3D)
 ![Google Gemini API](https://img.shields.io/badge/Google_Gemini_API-0A0A12?style=for-the-badge&logo=googlegemini&logoColor=7B2FFF&labelColor=121222)
 ![n8n](https://img.shields.io/badge/n8n-0A0A12?style=for-the-badge&logo=n8n&logoColor=FF00E5&labelColor=121222)
 ![Antigravity IDE](https://img.shields.io/badge/Google_Antigravity-IDE_%2F_CLI-0A0A12?style=for-the-badge&labelColor=00F5FF)
@@ -133,7 +133,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=scary-sherlock&background=0A0A12&border=7B2FFF&ring=00F5FF&fire=FF00E5&currStreakLabel=00F5FF&sideNums=E6E6FA&sideLabels=FF00E5&dates=A0A0C0&hide_border=true" width="72%" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=scary-sherlock&background=0A0A12&border=7B2FFF&ring=00F5FF&fire=FF00E5&currStreakLabel=00F5FF&sideNums=E6E6FA&sideLabels=FF00E5&dates=A0A0C0&hide_border=true" width="495" alt="GitHub Streak"/>
 
 <br/><br/>
 
@@ -161,7 +161,7 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-0A0A12?style=for-the-badge&logo=github&logoColor=00F5FF&labelColor=121222)](https://github.com/scary-sherlock)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A12?style=for-the-badge&logo=linkedin&logoColor=00F5FF&labelColor=121222)](https://www.linkedin.com/in/siddhanta-dutta-mudi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A12?style=for-the-badge&labelColor=121222&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwRjVGRiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/siddhanta-dutta-mudi)
 [![X](https://img.shields.io/badge/X-0A0A12?style=for-the-badge&logo=x&logoColor=FF00E5&labelColor=121222)](https://x.com/scary_sherlock4)
 [![Instagram](https://img.shields.io/badge/Instagram-0A0A12?style=for-the-badge&logo=instagram&logoColor=FF00E5&labelColor=121222)](https://www.instagram.com/scarysherlock_4)
 [![Discord](https://img.shields.io/badge/Discord-0A0A12?style=for-the-badge&logo=discord&logoColor=7B2FFF&labelColor=121222)](https://discord.com/users/1107957355750109224)
