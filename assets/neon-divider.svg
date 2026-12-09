@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="6" viewBox="0 0 1000 6">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#00F5FF">
+        <animate attributeName="stop-color" values="#00F5FF;#FF00E5;#7B2FFF;#00F5FF" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#FF00E5">
+        <animate attributeName="stop-color" values="#FF00E5;#7B2FFF;#00F5FF;#FF00E5" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="6" rx="3" fill="url(#g)"/>
+</svg>
